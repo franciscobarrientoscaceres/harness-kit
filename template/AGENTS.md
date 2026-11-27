@@ -50,6 +50,9 @@
 - **No saltes la puerta de aprobación humana.** El leader detiene el flujo
   en `spec_ready` y espera.
 - **Documenta lo que haces** en `progress/current.md` mientras trabajas, no al final.
+- **La documentación va siempre alineada con lo implementado.** Todo cambio de código, de operación o de una
+  decisión actualiza en el mismo commit los documentos que lo describen (`README.md`, `CLAUDE.md`, este archivo,
+  `docs/` y `{{FEATURE_LIST}}`), incluida la fecha de cualquier bloque "Estado al …".
 - **Deja el repositorio limpio** antes de cerrar la sesión (ver §5).
 - **Si no sabes algo, busca en `docs/` y `.kiro/steering/`** antes de inventarlo.
 
@@ -101,6 +104,7 @@ Antes de terminar:
 3. Mueve el resumen de `progress/current.md` al final de `progress/history.md`.
 4. Vacía `progress/current.md` dejando solo la plantilla.
 5. No dejes archivos temporales, ni `print()` de debug, ni TODOs sin contexto.
+6. Revisa que `README.md`, `CLAUDE.md` y `docs/` describan lo que quedó implementado; si no, corrígelos antes de cerrar.
 
 ## 6. Si te bloqueas
 
